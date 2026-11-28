@@ -1,0 +1,17 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeVolaris Icons 1.0.0</title><link rel="stylesheet" href="../css/dvi.css"><link rel="stylesheet" href="demo.css"></head><body>
+<header><div class="brand"><i class="dvi dvi-devolaris"></i><b>DeVolaris Icons</b><span>v1.0.0 · 115 іконок · build 202611280300</span></div>
+<div class="tools"><input id="q" type="search" placeholder="Пошук: зберегти, рахунок, sync…" autofocus>
+<label>Розмір <input id="sz" type="range" min="16" max="64" value="28"></label>
+<label>Колір <input id="col" type="color" value="#2F86FF"></label>
+<div class="seg" role="group"><button data-mode="font" class="on">Шрифт</button><button data-mode="svg">SVG</button></div>
+<button id="theme" title="Світла / темна тема"><i class="dvi dvi-palette"></i></button></div></header>
+<main><section class="how"><h2>Як підключити</h2>
+<pre>&lt;link rel="stylesheet" href="css/dvi.css"&gt;
+&lt;i class="dvi dvi-save" aria-hidden="true"&gt;&lt;/i&gt;         ← шрифт
+&lt;svg class="dvi-svg"&gt;&lt;use href="sprite/dvi-sprite.svg#dvi-save"/&gt;&lt;/svg&gt;   ← спрайт
+&lt;script src="js/dvi.js"&gt;&lt;/script&gt; &lt;i data-dvi="save"&gt;&lt;/i&gt;   ← inline SVG</pre>
+<p>Кнопка лише з іконкою: обов'язково <code>title</code> і <code>aria-label</code>. Колір — <code>currentColor</code>: <span class="dvi-ok"><i class="dvi dvi-save"></i> зберегти</span> · <span class="dvi-danger"><i class="dvi dvi-delete"></i> видалити</span> · <span class="dvi-info"><i class="dvi dvi-edit"></i> редагувати</span>.</p></section>
+<div id="grid" class="grid"></div><p id="none" hidden>Нічого не знайдено.</p></main>
+<div id="toast" role="status"></div>
+<script src="../js/dvi.js"></script><script src="demo.js"></script></body></html>

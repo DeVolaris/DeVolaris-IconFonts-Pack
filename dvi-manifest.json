@@ -1,0 +1,701 @@
+{
+ "name": "DeVolaris Icons",
+ "version": "1.0.0",
+ "build": "202611280300",
+ "prefix": "dvi",
+ "grid": 24,
+ "stroke": 1.8,
+ "ecosystem": ">= 12.5.0",
+ "icons": [
+  {
+   "name": "save",
+   "code": "e900",
+   "char": "",
+   "tags": "зберегти save store"
+  },
+  {
+   "name": "edit",
+   "code": "e901",
+   "char": "",
+   "tags": "редагувати змінити edit pencil"
+  },
+  {
+   "name": "delete",
+   "code": "e902",
+   "char": "",
+   "tags": "видалити delete trash remove"
+  },
+  {
+   "name": "add",
+   "code": "e903",
+   "char": "",
+   "tags": "додати створити новий add plus new"
+  },
+  {
+   "name": "add-circle",
+   "code": "e904",
+   "char": "",
+   "tags": "додати add circle"
+  },
+  {
+   "name": "minus",
+   "code": "e905",
+   "char": "",
+   "tags": "мінус minus"
+  },
+  {
+   "name": "close",
+   "code": "e906",
+   "char": "",
+   "tags": "закрити скасувати close x cancel"
+  },
+  {
+   "name": "check",
+   "code": "e907",
+   "char": "",
+   "tags": "готово так ok check done"
+  },
+  {
+   "name": "check-circle",
+   "code": "e908",
+   "char": "",
+   "tags": "успіх виконано success"
+  },
+  {
+   "name": "x-circle",
+   "code": "e909",
+   "char": "",
+   "tags": "помилка error fail"
+  },
+  {
+   "name": "copy",
+   "code": "e90a",
+   "char": "",
+   "tags": "копіювати copy duplicate"
+  },
+  {
+   "name": "duplicate",
+   "code": "e90b",
+   "char": "",
+   "tags": "дублювати clone"
+  },
+  {
+   "name": "search",
+   "code": "e90c",
+   "char": "",
+   "tags": "пошук знайти search find"
+  },
+  {
+   "name": "filter",
+   "code": "e90d",
+   "char": "",
+   "tags": "фільтр filter"
+  },
+  {
+   "name": "sort",
+   "code": "e90e",
+   "char": "",
+   "tags": "сортувати sort"
+  },
+  {
+   "name": "refresh",
+   "code": "e90f",
+   "char": "",
+   "tags": "оновити синхронізувати refresh sync reload"
+  },
+  {
+   "name": "sync",
+   "code": "e910",
+   "char": "",
+   "tags": "синхронізація sync"
+  },
+  {
+   "name": "download",
+   "code": "e911",
+   "char": "",
+   "tags": "завантажити скачати download"
+  },
+  {
+   "name": "upload",
+   "code": "e912",
+   "char": "",
+   "tags": "завантажити імпорт upload import"
+  },
+  {
+   "name": "import",
+   "code": "e913",
+   "char": "",
+   "tags": "імпорт import"
+  },
+  {
+   "name": "export",
+   "code": "e914",
+   "char": "",
+   "tags": "експорт export"
+  },
+  {
+   "name": "print",
+   "code": "e915",
+   "char": "",
+   "tags": "друк print"
+  },
+  {
+   "name": "send",
+   "code": "e916",
+   "char": "",
+   "tags": "надіслати відправити send telegram"
+  },
+  {
+   "name": "share",
+   "code": "e917",
+   "char": "",
+   "tags": "поділитися share"
+  },
+  {
+   "name": "link",
+   "code": "e918",
+   "char": "",
+   "tags": "посилання link url"
+  },
+  {
+   "name": "external",
+   "code": "e919",
+   "char": "",
+   "tags": "відкрити зовнішнє external open new tab"
+  },
+  {
+   "name": "view",
+   "code": "e91a",
+   "char": "",
+   "tags": "переглянути показати view eye preview"
+  },
+  {
+   "name": "hide",
+   "code": "e91b",
+   "char": "",
+   "tags": "приховати hide eye off"
+  },
+  {
+   "name": "lock",
+   "code": "e91c",
+   "char": "",
+   "tags": "замок заблокувати lock locked"
+  },
+  {
+   "name": "unlock",
+   "code": "e91d",
+   "char": "",
+   "tags": "розблокувати unlock"
+  },
+  {
+   "name": "key",
+   "code": "e91e",
+   "char": "",
+   "tags": "ключ api токен key token"
+  },
+  {
+   "name": "power",
+   "code": "e91f",
+   "char": "",
+   "tags": "увімкнути вимкнути power"
+  },
+  {
+   "name": "login",
+   "code": "e920",
+   "char": "",
+   "tags": "увійти вхід login sign in"
+  },
+  {
+   "name": "logout",
+   "code": "e921",
+   "char": "",
+   "tags": "вийти вихід logout"
+  },
+  {
+   "name": "play",
+   "code": "e922",
+   "char": "",
+   "tags": "запустити play run start"
+  },
+  {
+   "name": "pause",
+   "code": "e923",
+   "char": "",
+   "tags": "пауза призупинити pause suspend"
+  },
+  {
+   "name": "stop",
+   "code": "e924",
+   "char": "",
+   "tags": "зупинити stop"
+  },
+  {
+   "name": "undo",
+   "code": "e925",
+   "char": "",
+   "tags": "скасувати повернути undo revert"
+  },
+  {
+   "name": "merge",
+   "code": "e926",
+   "char": "",
+   "tags": "об'єднати merge"
+  },
+  {
+   "name": "split",
+   "code": "e927",
+   "char": "",
+   "tags": "розділити split"
+  },
+  {
+   "name": "archive",
+   "code": "e928",
+   "char": "",
+   "tags": "архів archive"
+  },
+  {
+   "name": "pin",
+   "code": "e929",
+   "char": "",
+   "tags": "закріпити pin"
+  },
+  {
+   "name": "star",
+   "code": "e92a",
+   "char": "",
+   "tags": "обране star favorite"
+  },
+  {
+   "name": "home",
+   "code": "e92b",
+   "char": "",
+   "tags": "головна робоче місце home desk"
+  },
+  {
+   "name": "dashboard",
+   "code": "e92c",
+   "char": "",
+   "tags": "панель огляд дашборд dashboard overview"
+  },
+  {
+   "name": "menu",
+   "code": "e92d",
+   "char": "",
+   "tags": "меню menu"
+  },
+  {
+   "name": "more",
+   "code": "e92e",
+   "char": "",
+   "tags": "ще більше more"
+  },
+  {
+   "name": "more-v",
+   "code": "e92f",
+   "char": "",
+   "tags": "ще дії more vertical"
+  },
+  {
+   "name": "chevron-left",
+   "code": "e930",
+   "char": "",
+   "tags": "назад left"
+  },
+  {
+   "name": "chevron-right",
+   "code": "e931",
+   "char": "",
+   "tags": "далі right"
+  },
+  {
+   "name": "chevron-up",
+   "code": "e932",
+   "char": "",
+   "tags": "вгору up"
+  },
+  {
+   "name": "chevron-down",
+   "code": "e933",
+   "char": "",
+   "tags": "вниз down"
+  },
+  {
+   "name": "arrow-left",
+   "code": "e934",
+   "char": "",
+   "tags": "назад back"
+  },
+  {
+   "name": "arrow-right",
+   "code": "e935",
+   "char": "",
+   "tags": "далі next"
+  },
+  {
+   "name": "arrow-up-right",
+   "code": "e936",
+   "char": "",
+   "tags": "зростання вгору up right"
+  },
+  {
+   "name": "sidebar",
+   "code": "e937",
+   "char": "",
+   "tags": "бічна панель sidebar"
+  },
+  {
+   "name": "expand",
+   "code": "e938",
+   "char": "",
+   "tags": "розгорнути expand fullscreen"
+  },
+  {
+   "name": "collapse",
+   "code": "e939",
+   "char": "",
+   "tags": "згорнути collapse"
+  },
+  {
+   "name": "user",
+   "code": "e93a",
+   "char": "",
+   "tags": "користувач профіль user profile"
+  },
+  {
+   "name": "users",
+   "code": "e93b",
+   "char": "",
+   "tags": "клієнти команда users clients team"
+  },
+  {
+   "name": "user-plus",
+   "code": "e93c",
+   "char": "",
+   "tags": "новий клієнт add user"
+  },
+  {
+   "name": "briefcase",
+   "code": "e93d",
+   "char": "",
+   "tags": "фоп виконавець компанія briefcase company"
+  },
+  {
+   "name": "id-card",
+   "code": "e93e",
+   "char": "",
+   "tags": "реквізити id card"
+  },
+  {
+   "name": "file",
+   "code": "e93f",
+   "char": "",
+   "tags": "файл документ file document"
+  },
+  {
+   "name": "invoice",
+   "code": "e940",
+   "char": "",
+   "tags": "рахунок invoice receipt bill"
+  },
+  {
+   "name": "act",
+   "code": "e941",
+   "char": "",
+   "tags": "акт виконаних робіт act accepted"
+  },
+  {
+   "name": "contract",
+   "code": "e942",
+   "char": "",
+   "tags": "договір підпис contract signature"
+  },
+  {
+   "name": "appendix",
+   "code": "e943",
+   "char": "",
+   "tags": "додаток appendix attachment"
+  },
+  {
+   "name": "pdf",
+   "code": "e944",
+   "char": "",
+   "tags": "pdf"
+  },
+  {
+   "name": "image",
+   "code": "e945",
+   "char": "",
+   "tags": "зображення мініатюра image thumbnail"
+  },
+  {
+   "name": "template",
+   "code": "e946",
+   "char": "",
+   "tags": "шаблон template layout"
+  },
+  {
+   "name": "money",
+   "code": "e947",
+   "char": "",
+   "tags": "гроші оплата сума money cash payment"
+  },
+  {
+   "name": "card",
+   "code": "e948",
+   "char": "",
+   "tags": "картка оплата card payment"
+  },
+  {
+   "name": "wallet",
+   "code": "e949",
+   "char": "",
+   "tags": "баланс гаманець wallet balance"
+  },
+  {
+   "name": "percent",
+   "code": "e94a",
+   "char": "",
+   "tags": "знижка податок відсоток percent discount tax"
+  },
+  {
+   "name": "tag",
+   "code": "e94b",
+   "char": "",
+   "tags": "ціна тариф каталог tag price catalog"
+  },
+  {
+   "name": "cart",
+   "code": "e94c",
+   "char": "",
+   "tags": "замовити кошик cart order"
+  },
+  {
+   "name": "box",
+   "code": "e94d",
+   "char": "",
+   "tags": "послуга пакет box package service"
+  },
+  {
+   "name": "repeat",
+   "code": "e94e",
+   "char": "",
+   "tags": "регулярні підписки repeat recurring subscription"
+  },
+  {
+   "name": "calendar",
+   "code": "e94f",
+   "char": "",
+   "tags": "дата календар calendar date"
+  },
+  {
+   "name": "clock",
+   "code": "e950",
+   "char": "",
+   "tags": "час clock time"
+  },
+  {
+   "name": "history",
+   "code": "e951",
+   "char": "",
+   "tags": "історія журнал history log"
+  },
+  {
+   "name": "timer",
+   "code": "e952",
+   "char": "",
+   "tags": "таймер timer countdown"
+  },
+  {
+   "name": "mail",
+   "code": "e953",
+   "char": "",
+   "tags": "пошта email mail"
+  },
+  {
+   "name": "chat",
+   "code": "e954",
+   "char": "",
+   "tags": "чат повідомлення chat message ticket"
+  },
+  {
+   "name": "bell",
+   "code": "e955",
+   "char": "",
+   "tags": "сповіщення notification bell"
+  },
+  {
+   "name": "phone",
+   "code": "e956",
+   "char": "",
+   "tags": "телефон phone call"
+  },
+  {
+   "name": "inbox",
+   "code": "e957",
+   "char": "",
+   "tags": "заявки вхідні inbox leads requests"
+  },
+  {
+   "name": "help",
+   "code": "e958",
+   "char": "",
+   "tags": "довідка допомога help"
+  },
+  {
+   "name": "info",
+   "code": "e959",
+   "char": "",
+   "tags": "інфо information info"
+  },
+  {
+   "name": "warning",
+   "code": "e95a",
+   "char": "",
+   "tags": "увага попередження warning alert"
+  },
+  {
+   "name": "globe",
+   "code": "e95b",
+   "char": "",
+   "tags": "домен сайт глобус globe domain web"
+  },
+  {
+   "name": "server",
+   "code": "e95c",
+   "char": "",
+   "tags": "сервер хостинг server hosting"
+  },
+  {
+   "name": "database",
+   "code": "e95d",
+   "char": "",
+   "tags": "база даних database"
+  },
+  {
+   "name": "cloud",
+   "code": "e95e",
+   "char": "",
+   "tags": "хмара cloud"
+  },
+  {
+   "name": "cpu",
+   "code": "e95f",
+   "char": "",
+   "tags": "процесор cpu"
+  },
+  {
+   "name": "terminal",
+   "code": "e960",
+   "char": "",
+   "tags": "термінал консоль terminal console"
+  },
+  {
+   "name": "code",
+   "code": "e961",
+   "char": "",
+   "tags": "код code"
+  },
+  {
+   "name": "plug",
+   "code": "e962",
+   "char": "",
+   "tags": "підключення конектор інтеграція plug connect integration"
+  },
+  {
+   "name": "puzzle",
+   "code": "e963",
+   "char": "",
+   "tags": "модуль плагін module plugin"
+  },
+  {
+   "name": "shield",
+   "code": "e964",
+   "char": "",
+   "tags": "захист безпека shield security"
+  },
+  {
+   "name": "activity",
+   "code": "e965",
+   "char": "",
+   "tags": "стан моніторинг activity health"
+  },
+  {
+   "name": "settings",
+   "code": "e966",
+   "char": "",
+   "tags": "налаштування settings config"
+  },
+  {
+   "name": "sliders",
+   "code": "e967",
+   "char": "",
+   "tags": "параметри sliders options"
+  },
+  {
+   "name": "layers",
+   "code": "e968",
+   "char": "",
+   "tags": "шари напрями layers"
+  },
+  {
+   "name": "qr",
+   "code": "e969",
+   "char": "",
+   "tags": "qr код"
+  },
+  {
+   "name": "wrench",
+   "code": "e96a",
+   "char": "",
+   "tags": "виправити інструмент fix tools wrench"
+  },
+  {
+   "name": "bug",
+   "code": "e96b",
+   "char": "",
+   "tags": "помилка баг bug"
+  },
+  {
+   "name": "chart",
+   "code": "e96c",
+   "char": "",
+   "tags": "звіти графік chart report bar"
+  },
+  {
+   "name": "pie",
+   "code": "e96d",
+   "char": "",
+   "tags": "частка pie"
+  },
+  {
+   "name": "trend",
+   "code": "e96e",
+   "char": "",
+   "tags": "тренд зростання trend growth"
+  },
+  {
+   "name": "sparkles",
+   "code": "e96f",
+   "char": "",
+   "tags": "ai штучний інтелект магія sparkles"
+  },
+  {
+   "name": "bot",
+   "code": "e970",
+   "char": "",
+   "tags": "бот bot chatbot"
+  },
+  {
+   "name": "palette",
+   "code": "e971",
+   "char": "",
+   "tags": "тема стиль palette theme"
+  },
+  {
+   "name": "devolaris",
+   "code": "e972",
+   "char": "",
+   "tags": "devolaris бренд логотип brand logo"
+  }
+ ]
+}
