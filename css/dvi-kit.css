@@ -1,0 +1,62 @@
+/*! DeVolaris Icons 1.2.0.0 · Kit — бейджі, чипи статусів, кольорові іконки, круглі кнопки-плитки. Без залежностей; підключати після dvi.css (не обовʼязково). */
+:root{--dvk-green:#16A34A;--dvk-red:#DC2626;--dvk-amber:#F59E0B;--dvk-blue:#2F86FF;--dvk-gray:#8EA0BF;--dvk-navy:#0D2A66;--dvk-purple:#7C3AED;--dvk-orange:#F97316;--dvk-teal:#14B8A6;--dvk-tile:rgba(120,135,165,.16);--dvk-tile-b:rgba(120,135,165,.28);--dvk-tile-on:#fff;--dvk-ink:#0B1630}
+/* кольорові іконки: <svg class="dvc"><use href="dvi-color.svg#dvc-st-ok"/></svg> або <img class="dvc" src="svg-color/st-ok.svg"> */
+.dvc{width:1.15em;height:1.15em;vertical-align:-.22em;flex:none;display:inline-block}.dvc-lg{width:1.6em;height:1.6em}.dvc-2x{width:2.3em;height:2.3em}
+.dvc-pulse{animation:dvk-pulse 1.6s ease-in-out infinite}@keyframes dvk-pulse{50%{opacity:.45}}
+/* бейджі (кейкапи): <span class="dvb dvb-new">NEW</span> */
+.dvb{--c:var(--dvk-blue);display:inline-flex;align-items:center;gap:.3em;height:1.55em;padding:0 .55em;border-radius:.5em;font:800 .68em/1 Inter,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;white-space:nowrap;vertical-align:.12em;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--c) 70%,#fff) 0%,var(--c) 55%,color-mix(in srgb,var(--c) 78%,#000) 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 1px 2px rgba(10,20,40,.18)}
+.dvb-soft{background:color-mix(in srgb,var(--c) 14%,transparent);color:color-mix(in srgb,var(--c) 82%,#000);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 30%,transparent)}
+@media (prefers-color-scheme:dark){.dvb-soft{color:color-mix(in srgb,var(--c) 60%,#fff)}}
+@media (prefers-color-scheme:dark){:root{--dvk-navy:#6F8FD6}}:is([data-theme=dark],.dark){--dvk-navy:#6F8FD6}
+:is([data-theme=dark],.dark) .dvb-soft{color:color-mix(in srgb,var(--c) 60%,#fff)}
+.dvb-key{--c:#8A97AE;color:#fff;border-radius:.45em}
+.dvb-num{min-width:1.55em;justify-content:center;padding:0 .4em;border-radius:99px;letter-spacing:0}
+.dvb-new{--c:var(--dvk-blue)}
+.dvb-upd{--c:var(--dvk-teal)}
+.dvb-fix{--c:var(--dvk-green)}
+.dvb-sec{--c:var(--dvk-red)}
+.dvb-perf{--c:var(--dvk-purple)}
+.dvb-beta{--c:var(--dvk-purple)}
+.dvb-lts{--c:var(--dvk-navy)}
+.dvb-hot{--c:var(--dvk-orange)}
+.dvb-top{--c:var(--dvk-amber)}.dvb-top:not(.dvb-soft){color:#3B2A00}
+.dvb-pro{--c:var(--dvk-navy)}
+.dvb-sale{--c:var(--dvk-red)}
+.dvb-ok{--c:var(--dvk-green)}
+.dvb-soon{--c:var(--dvk-gray)}
+.dvb-deprecated{--c:var(--dvk-gray)}
+.dvb-ai{--c:var(--dvk-purple)}
+/* чипи статусів: <span class="dvs dvs-ok"><svg class="dvc">…</svg>Працює</span> */
+.dvs{--c:var(--dvk-gray);display:inline-flex;align-items:center;gap:.4em;padding:.22em .65em .22em .3em;border-radius:99px;font-size:.85em;font-weight:600;line-height:1.3;white-space:nowrap;
+  background:color-mix(in srgb,var(--c) 12%,transparent);color:color-mix(in srgb,var(--c) 85%,#000);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 26%,transparent)}
+:is([data-theme=dark],.dark) .dvs{color:color-mix(in srgb,var(--c) 55%,#fff)}
+.dvs .dvc{width:1.25em;height:1.25em}.dvs-dot::before{content:"";width:.55em;height:.55em;margin-left:.3em;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px color-mix(in srgb,var(--c) 22%,transparent)}
+.dvs-ok{--c:var(--dvk-green)}.dvs-danger{--c:var(--dvk-red)}.dvs-warn{--c:var(--dvk-amber)}.dvs-info{--c:var(--dvk-blue)}.dvs-muted{--c:var(--dvk-gray)}.dvs-navy{--c:var(--dvk-navy)}.dvs-purple{--c:var(--dvk-purple)}.dvs-orange{--c:var(--dvk-orange)}.dvs-teal{--c:var(--dvk-teal)}
+.dvs-navy,.dvb-soft.dvb-lts,.dvb-soft.dvb-pro{--c:#5272BE}
+/* круглі кнопки-плитки (як у пункті керування): <button class="dvt" aria-pressed="true" title="Не турбувати"><svg class="dvi-svg">…</svg></button> */
+.dvt{--s:44px;--c:var(--dvk-blue);position:relative;display:inline-grid;place-items:center;width:var(--s);height:var(--s);padding:0;border:0;border-radius:50%;cursor:pointer;color:inherit;font-size:calc(var(--s)*.44);
+  background:var(--dvk-tile);box-shadow:inset 0 0 0 1px var(--dvk-tile-b);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);transition:background .18s,color .18s,transform .12s,box-shadow .18s}
+.dvt:hover{background:color-mix(in srgb,var(--dvk-tile) 100%,rgba(120,135,165,.14))}.dvt:active{transform:scale(.94)}
+.dvt:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+.dvt[aria-pressed=true],.dvt.is-on{background:var(--dvk-tile-on);color:var(--c);box-shadow:0 2px 10px rgba(10,20,40,.18)}
+.dvt-fill[aria-pressed=true],.dvt-fill.is-on{background:var(--c);color:#fff}
+.dvt:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.dvt-sm{--s:34px}.dvt-lg{--s:56px}.dvt-sq{border-radius:28%}
+.dvt-ok{--c:var(--dvk-green)}.dvt-danger{--c:var(--dvk-red)}.dvt-warn{--c:var(--dvk-amber)}.dvt-purple{--c:var(--dvk-purple)}.dvt-navy{--c:var(--dvk-navy)}.dvt-orange{--c:var(--dvk-orange)}
+.dvt .dvt-dot{position:absolute;top:6%;right:6%;width:22%;height:22%;border-radius:50%;background:var(--dvk-red);box-shadow:0 0 0 2px var(--dvk-tile-on)}
+.dvt-wide{width:auto;min-width:calc(var(--s)*2.6);border-radius:99px;grid-auto-flow:column;gap:.55em;padding:0 1.1em 0 .45em;font:600 13px/1.15 Inter,system-ui,sans-serif;justify-content:start;text-align:left}
+.dvt-wide>.dvt-ic{display:grid;place-items:center;width:calc(var(--s) - 8px);height:calc(var(--s) - 8px);border-radius:50%;background:rgba(120,135,165,.2);font-size:calc(var(--s)*.42)}
+.dvt-wide[aria-pressed=true]>.dvt-ic,.dvt-wide.is-on>.dvt-ic{background:var(--c);color:#fff}.dvt-wide small{display:block;font-weight:500;opacity:.65;font-size:11px}
+.dvt-group{display:inline-flex;flex-wrap:wrap;gap:10px;padding:10px;border-radius:26px;background:rgba(120,135,165,.08);box-shadow:inset 0 0 0 1px rgba(120,135,165,.16)}
+.dvt-rec[aria-pressed=true]{color:var(--dvk-red)}.dvt-rec[aria-pressed=true] svg{animation:dvk-pulse 1.6s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.dvc-pulse,.dvt-rec[aria-pressed=true] svg{animation:none}.dvt{transition:none}}
+@media (pointer:coarse){.dvt{--s:48px}.dvt-sm{--s:40px}}
+/* сумісність із гілкою GitHub DeVolaris-IconFonts-Pack 1.1.0 */
+.dvi-pulse{animation:dvk-pulse 1.6s ease-in-out infinite}.dvi-premium{color:#7C3AED}.dvi-brand{color:#2F86FF}.dvi-muted{color:#8EA0BF}
+.dvi-tile{display:inline-flex;align-items:center;justify-content:center;width:2em;height:2em;border-radius:.6em;line-height:1;vertical-align:middle;background:color-mix(in srgb,currentColor 14%,transparent);flex:none}
+.dvi-tile>.dvi,.dvi-tile>svg{vertical-align:0}.dvi-tile-solid{background:currentColor}.dvi-tile-solid>*{color:#fff}.dvi-round{border-radius:50%}
+@media (prefers-reduced-motion:reduce){.dvi-pulse{animation:none}}
+/* бренди (слоти): <span class="dvbr" style="--c:#229ED9">…</span> */
+.dvbr{--c:var(--dvk-gray);display:inline-grid;place-items:center;width:1.5em;height:1.5em;border-radius:28%;background:var(--c);color:#fff;font-size:1em;vertical-align:-.35em}
+.dvbr>svg,.dvbr>img{width:62%;height:62%}.dvbr.is-official{background:none}.dvbr.is-official>svg,.dvbr.is-official>img{width:100%;height:100%}

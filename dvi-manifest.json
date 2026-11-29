@@ -1,701 +1,3605 @@
 {
  "name": "DeVolaris Icons",
- "version": "1.0.0",
- "build": "202611280300",
+ "version": "1.2.0.0",
+ "build": "202611290230",
  "prefix": "dvi",
  "grid": 24,
  "stroke": 1.8,
+ "codepoints": "U+E900–U+EA3D",
  "ecosystem": ">= 12.5.0",
+ "count": 318,
+ "categories": [
+  {
+   "id": "actions",
+   "label": "Дії",
+   "icons": [
+    "save",
+    "edit",
+    "delete",
+    "add",
+    "add-circle",
+    "minus",
+    "close",
+    "check",
+    "copy",
+    "duplicate",
+    "search",
+    "filter",
+    "sort",
+    "refresh",
+    "sync",
+    "redo",
+    "undo",
+    "restore",
+    "download",
+    "upload",
+    "import",
+    "export",
+    "print",
+    "send",
+    "share",
+    "link",
+    "external",
+    "view",
+    "hide",
+    "lock",
+    "unlock",
+    "key",
+    "power",
+    "login",
+    "logout",
+    "play",
+    "pause",
+    "stop",
+    "merge",
+    "split",
+    "archive",
+    "pin",
+    "star",
+    "bookmark",
+    "flag",
+    "move",
+    "swap",
+    "grip",
+    "reply",
+    "forward",
+    "attach",
+    "eraser",
+    "zoom-in",
+    "zoom-out",
+    "check-square",
+    "square",
+    "toggle-on",
+    "toggle-off",
+    "bolt",
+    "rocket",
+    "wand",
+    "note-add",
+    "hammer",
+    "scissors",
+    "paperclip",
+    "languages"
+   ]
+  },
+  {
+   "id": "nav",
+   "label": "Навігація й вигляд",
+   "icons": [
+    "home",
+    "dashboard",
+    "menu",
+    "more",
+    "more-v",
+    "chevron-left",
+    "chevron-right",
+    "chevron-up",
+    "chevron-down",
+    "chevrons-left",
+    "chevrons-right",
+    "arrow-left",
+    "arrow-right",
+    "arrow-up",
+    "arrow-down",
+    "arrow-up-right",
+    "sidebar",
+    "panel-close",
+    "panel-open",
+    "expand",
+    "collapse",
+    "fold",
+    "unfold",
+    "list",
+    "list-ordered",
+    "grid",
+    "table",
+    "columns",
+    "kanban",
+    "tree",
+    "layers",
+    "blocks",
+    "template",
+    "browser",
+    "monitor",
+    "mobile",
+    "palette",
+    "sliders"
+   ]
+  },
+  {
+   "id": "status",
+   "label": "Стани",
+   "icons": [
+    "check-circle",
+    "x-circle",
+    "warning",
+    "info",
+    "help",
+    "dot",
+    "loader",
+    "hourglass",
+    "ban",
+    "pause-circle",
+    "circle-off",
+    "circle-dashed",
+    "shield-check",
+    "shield-alert",
+    "alert-octagon",
+    "badge-check",
+    "activity",
+    "gauge",
+    "heart-pulse",
+    "signal",
+    "verified",
+    "snooze",
+    "bell-snooze",
+    "focus",
+    "eye-off-alt",
+    "maintenance",
+    "link-off",
+    "wifi",
+    "wifi-off",
+    "radar",
+    "stopwatch",
+    "alarm",
+    "snowflake",
+    "alert-circle",
+    "status"
+   ]
+  },
+  {
+   "id": "people",
+   "label": "Люди й клієнти",
+   "icons": [
+    "user",
+    "users",
+    "user-plus",
+    "user-circle",
+    "user-check",
+    "user-x",
+    "user-cog",
+    "id-card",
+    "address-book",
+    "briefcase",
+    "building",
+    "store",
+    "handshake",
+    "target",
+    "ticket",
+    "headset",
+    "lifebuoy",
+    "heart",
+    "trophy"
+   ]
+  },
+  {
+   "id": "docs",
+   "label": "Документи",
+   "icons": [
+    "file",
+    "file-text",
+    "file-plus",
+    "file-check",
+    "file-search",
+    "file-chart",
+    "files",
+    "folder",
+    "folder-open",
+    "invoice",
+    "act",
+    "contract",
+    "appendix",
+    "waybill",
+    "pdf",
+    "image",
+    "template",
+    "clipboard",
+    "book",
+    "signature",
+    "stamp",
+    "scan",
+    "qr",
+    "checklist"
+   ]
+  },
+  {
+   "id": "finance",
+   "label": "Фінанси",
+   "icons": [
+    "money",
+    "coin",
+    "coins",
+    "card",
+    "wallet",
+    "wallet-plus",
+    "bank",
+    "receipt",
+    "refund",
+    "discount",
+    "credit",
+    "percent",
+    "tag",
+    "cart",
+    "box",
+    "repeat",
+    "calculator",
+    "scale",
+    "income",
+    "expense",
+    "chart",
+    "pie",
+    "trend",
+    "hryvnia",
+    "dollar",
+    "euro",
+    "crypto",
+    "exchange",
+    "badge-percent",
+    "gift"
+   ]
+  },
+  {
+   "id": "comm",
+   "label": "Звʼязок",
+   "icons": [
+    "mail",
+    "mail-open",
+    "at-sign",
+    "chat",
+    "chat-dots",
+    "messenger",
+    "chat-phone",
+    "bell",
+    "bell-off",
+    "phone",
+    "phone-call",
+    "video",
+    "inbox",
+    "outbox",
+    "megaphone",
+    "webhook"
+   ]
+  },
+  {
+   "id": "infra",
+   "label": "Інфраструктура й хостинг",
+   "icons": [
+    "globe",
+    "domain",
+    "dns",
+    "ssl",
+    "certificate",
+    "server",
+    "vps",
+    "panel",
+    "mail-server",
+    "cloud",
+    "cloud-upload",
+    "cloud-download",
+    "cdn",
+    "database",
+    "backup",
+    "hdd",
+    "memory",
+    "cpu",
+    "network",
+    "firewall",
+    "terminal",
+    "code",
+    "api",
+    "plug",
+    "token",
+    "two-factor",
+    "fingerprint",
+    "session",
+    "shield",
+    "guard",
+    "bug",
+    "wrench",
+    "settings",
+    "cron",
+    "calendar",
+    "clock",
+    "history",
+    "timer",
+    "log",
+    "node",
+    "sso",
+    "update",
+    "install",
+    "module",
+    "puzzle",
+    "flask",
+    "git-branch"
+   ]
+  },
+  {
+   "id": "marketing",
+   "label": "Веб, маркетинг, AI",
+   "icons": [
+    "seo",
+    "pen-tool",
+    "language",
+    "map-pin",
+    "sparkles",
+    "brain",
+    "prompt",
+    "bot",
+    "flow",
+    "thumbs-up",
+    "thumbs-down",
+    "fire",
+    "crown",
+    "gem",
+    "accessibility",
+    "magnet",
+    "lightbulb"
+   ]
+  },
+  {
+   "id": "media",
+   "label": "Медіа й звук",
+   "icons": [
+    "volume",
+    "volume-x",
+    "mic",
+    "mic-off",
+    "record",
+    "play-pause",
+    "rewind",
+    "fast-forward",
+    "eject",
+    "stop-circle"
+   ]
+  },
+  {
+   "id": "priority",
+   "label": "Пріоритет і тренди",
+   "icons": [
+    "chevrons-up",
+    "chevrons-down",
+    "diamond",
+    "trend-down",
+    "arrow-down-right",
+    "infinity",
+    "hash"
+   ]
+  },
+  {
+   "id": "devices",
+   "label": "Пристрої й логістика",
+   "icons": [
+    "smartphone",
+    "battery",
+    "truck",
+    "car"
+   ]
+  },
+  {
+   "id": "theme",
+   "label": "Тема й час доби",
+   "icons": [
+    "sun",
+    "moon",
+    "sunrise",
+    "sunset",
+    "contrast"
+   ]
+  },
+  {
+   "id": "brand",
+   "label": "Бренд",
+   "icons": [
+    "devolaris"
+   ]
+  }
+ ],
+ "aliases": {
+  "usercircle": "user-circle",
+  "layout": "template",
+  "bars": "chart",
+  "life": "lifebuoy",
+  "db": "database",
+  "chev": "chevron-down",
+  "rail": "panel-close",
+  "unrail": "panel-open",
+  "out": "external",
+  "x": "close",
+  "pencil": "edit",
+  "plus": "add",
+  "tg": "messenger",
+  "hook": "webhook",
+  "pulse": "activity",
+  "ok": "check-circle",
+  "fail": "x-circle",
+  "warn": "warning",
+  "off": "circle-off",
+  "ext": "external",
+  "arrow": "arrow-right",
+  "auto": "car",
+  "dawn": "sunrise",
+  "day": "sun",
+  "evening": "sunset",
+  "night": "moon",
+  "calc": "calculator",
+  "spark": "sparkles",
+  "wa": "chat-phone",
+  "gear": "settings",
+  "stack": "layers",
+  "web": "browser",
+  "win": "trophy",
+  "sla": "gauge",
+  "down": "chevron-down",
+  "trash": "delete",
+  "pen": "edit",
+  "eye": "view",
+  "eye-off": "hide",
+  "cog": "settings",
+  "gear-alt": "settings",
+  "plus-circle": "add-circle",
+  "refresh-cw": "refresh",
+  "telegram": "messenger",
+  "whatsapp": "chat-phone",
+  "viber": "chat-phone",
+  "hetzner": "vps",
+  "cloudflare": "cdn",
+  "erp": "clipboard",
+  "crm": "kanban",
+  "test": "flask",
+  "selftest": "flask",
+  "audit": "log",
+  "queue": "list-ordered",
+  "transfer": "waybill",
+  "nakladna": "waybill",
+  "tax": "scale",
+  "topup": "wallet-plus",
+  "ads": "megaphone",
+  "zone": "dns",
+  "zones": "dns",
+  "ai": "sparkles",
+  "zzz": "snooze",
+  "dnd": "focus",
+  "do-not-disturb": "focus",
+  "mute": "volume-x",
+  "unmute": "volume",
+  "sound": "volume",
+  "ignore": "eye-off-alt",
+  "paused": "pause-circle",
+  "unlink": "link-off",
+  "offline": "wifi-off",
+  "online": "wifi",
+  "uptime": "radar",
+  "monitoring": "radar",
+  "response": "stopwatch",
+  "rec": "record",
+  "priority-high": "chevrons-up",
+  "priority-low": "chevrons-down",
+  "unlimited": "infinity",
+  "like": "thumbs-up",
+  "dislike": "thumbs-down",
+  "hot": "fire",
+  "vip": "crown",
+  "premium": "gem",
+  "bonus": "gift",
+  "sale": "badge-percent",
+  "frozen": "snowflake",
+  "freeze": "snowflake",
+  "uah": "hryvnia",
+  "usd": "dollar",
+  "eur": "euro",
+  "usdt": "crypto",
+  "btc": "crypto",
+  "rate": "exchange",
+  "fix": "wrench",
+  "build": "hammer",
+  "works": "maintenance",
+  "a11y": "accessibility",
+  "approved": "verified",
+  "volume-off": "volume-x",
+  "mobile": "smartphone",
+  "phone-mobile": "smartphone",
+  "delivery": "truck",
+  "shipping": "truck",
+  "idea": "lightbulb",
+  "attach": "paperclip",
+  "cut": "scissors",
+  "branch": "git-branch",
+  "lang": "languages",
+  "translate": "languages",
+  "todo": "checklist",
+  "dot": "status",
+  "alert": "alert-circle",
+  "vehicle": "car"
+ },
  "icons": [
   {
    "name": "save",
    "code": "e900",
-   "char": "",
-   "tags": "зберегти save store"
+   "category": "actions",
+   "tags": "зберегти save store",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "edit",
    "code": "e901",
-   "char": "",
-   "tags": "редагувати змінити edit pencil"
+   "category": "actions",
+   "tags": "редагувати змінити edit pencil",
+   "aliases": [
+    "pen",
+    "pencil"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "delete",
    "code": "e902",
-   "char": "",
-   "tags": "видалити delete trash remove"
+   "category": "actions",
+   "tags": "видалити delete trash remove",
+   "aliases": [
+    "trash"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "add",
    "code": "e903",
-   "char": "",
-   "tags": "додати створити новий add plus new"
+   "category": "actions",
+   "tags": "додати створити новий add plus new",
+   "aliases": [
+    "plus"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "add-circle",
    "code": "e904",
-   "char": "",
-   "tags": "додати add circle"
+   "category": "actions",
+   "tags": "додати add circle",
+   "aliases": [
+    "plus-circle"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "minus",
    "code": "e905",
-   "char": "",
-   "tags": "мінус minus"
+   "category": "actions",
+   "tags": "мінус minus",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "close",
    "code": "e906",
-   "char": "",
-   "tags": "закрити скасувати close x cancel"
+   "category": "actions",
+   "tags": "закрити скасувати close x cancel",
+   "aliases": [
+    "x"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "check",
    "code": "e907",
-   "char": "",
-   "tags": "готово так ok check done"
+   "category": "actions",
+   "tags": "готово так ok check done",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "check-circle",
    "code": "e908",
-   "char": "",
-   "tags": "успіх виконано success"
+   "category": "status",
+   "tags": "успіх виконано success",
+   "aliases": [
+    "ok"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "x-circle",
    "code": "e909",
-   "char": "",
-   "tags": "помилка error fail"
+   "category": "status",
+   "tags": "помилка error fail",
+   "aliases": [
+    "fail"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "copy",
    "code": "e90a",
-   "char": "",
-   "tags": "копіювати copy duplicate"
+   "category": "actions",
+   "tags": "копіювати copy duplicate",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "duplicate",
    "code": "e90b",
-   "char": "",
-   "tags": "дублювати clone"
+   "category": "actions",
+   "tags": "дублювати clone",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "search",
    "code": "e90c",
-   "char": "",
-   "tags": "пошук знайти search find"
+   "category": "actions",
+   "tags": "пошук знайти search find",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "filter",
    "code": "e90d",
-   "char": "",
-   "tags": "фільтр filter"
+   "category": "actions",
+   "tags": "фільтр filter",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "sort",
    "code": "e90e",
-   "char": "",
-   "tags": "сортувати sort"
+   "category": "actions",
+   "tags": "сортувати sort",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "refresh",
    "code": "e90f",
-   "char": "",
-   "tags": "оновити синхронізувати refresh sync reload"
+   "category": "actions",
+   "tags": "оновити синхронізувати refresh sync reload",
+   "aliases": [
+    "refresh-cw"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "sync",
    "code": "e910",
-   "char": "",
-   "tags": "синхронізація sync"
+   "category": "actions",
+   "tags": "синхронізація sync",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "download",
    "code": "e911",
-   "char": "",
-   "tags": "завантажити скачати download"
+   "category": "actions",
+   "tags": "завантажити скачати download",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "upload",
    "code": "e912",
-   "char": "",
-   "tags": "завантажити імпорт upload import"
+   "category": "actions",
+   "tags": "завантажити імпорт upload import",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "import",
    "code": "e913",
-   "char": "",
-   "tags": "імпорт import"
+   "category": "actions",
+   "tags": "імпорт import",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "export",
    "code": "e914",
-   "char": "",
-   "tags": "експорт export"
+   "category": "actions",
+   "tags": "експорт export",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "print",
    "code": "e915",
-   "char": "",
-   "tags": "друк print"
+   "category": "actions",
+   "tags": "друк print",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "send",
    "code": "e916",
-   "char": "",
-   "tags": "надіслати відправити send telegram"
+   "category": "actions",
+   "tags": "надіслати відправити send telegram",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "share",
    "code": "e917",
-   "char": "",
-   "tags": "поділитися share"
+   "category": "actions",
+   "tags": "поділитися share",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "link",
    "code": "e918",
-   "char": "",
-   "tags": "посилання link url"
+   "category": "actions",
+   "tags": "посилання link url",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "external",
    "code": "e919",
-   "char": "",
-   "tags": "відкрити зовнішнє external open new tab"
+   "category": "actions",
+   "tags": "відкрити зовнішнє external open new tab",
+   "aliases": [
+    "ext",
+    "out"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "view",
    "code": "e91a",
-   "char": "",
-   "tags": "переглянути показати view eye preview"
+   "category": "actions",
+   "tags": "переглянути показати view eye preview",
+   "aliases": [
+    "eye"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "hide",
    "code": "e91b",
-   "char": "",
-   "tags": "приховати hide eye off"
+   "category": "actions",
+   "tags": "приховати hide eye off",
+   "aliases": [
+    "eye-off"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "lock",
    "code": "e91c",
-   "char": "",
-   "tags": "замок заблокувати lock locked"
+   "category": "actions",
+   "tags": "замок заблокувати lock locked",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "unlock",
    "code": "e91d",
-   "char": "",
-   "tags": "розблокувати unlock"
+   "category": "actions",
+   "tags": "розблокувати unlock",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "key",
    "code": "e91e",
-   "char": "",
-   "tags": "ключ api токен key token"
+   "category": "actions",
+   "tags": "ключ api токен key token",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "power",
    "code": "e91f",
-   "char": "",
-   "tags": "увімкнути вимкнути power"
+   "category": "actions",
+   "tags": "увімкнути вимкнути power",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "login",
    "code": "e920",
-   "char": "",
-   "tags": "увійти вхід login sign in"
+   "category": "actions",
+   "tags": "увійти вхід login sign in",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "logout",
    "code": "e921",
-   "char": "",
-   "tags": "вийти вихід logout"
+   "category": "actions",
+   "tags": "вийти вихід logout",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "play",
    "code": "e922",
-   "char": "",
-   "tags": "запустити play run start"
+   "category": "actions",
+   "tags": "запустити play run start",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "pause",
    "code": "e923",
-   "char": "",
-   "tags": "пауза призупинити pause suspend"
+   "category": "actions",
+   "tags": "пауза призупинити pause suspend",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "stop",
    "code": "e924",
-   "char": "",
-   "tags": "зупинити stop"
+   "category": "actions",
+   "tags": "зупинити stop",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "undo",
    "code": "e925",
-   "char": "",
-   "tags": "скасувати повернути undo revert"
+   "category": "actions",
+   "tags": "скасувати повернути undo revert",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "merge",
    "code": "e926",
-   "char": "",
-   "tags": "об'єднати merge"
+   "category": "actions",
+   "tags": "об'єднати merge",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "split",
    "code": "e927",
-   "char": "",
-   "tags": "розділити split"
+   "category": "actions",
+   "tags": "розділити split",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "archive",
    "code": "e928",
-   "char": "",
-   "tags": "архів archive"
+   "category": "actions",
+   "tags": "архів archive",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "pin",
    "code": "e929",
-   "char": "",
-   "tags": "закріпити pin"
+   "category": "actions",
+   "tags": "закріпити pin",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "star",
    "code": "e92a",
-   "char": "",
-   "tags": "обране star favorite"
+   "category": "actions",
+   "tags": "обране star favorite",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "home",
    "code": "e92b",
-   "char": "",
-   "tags": "головна робоче місце home desk"
+   "category": "nav",
+   "tags": "головна робоче місце home desk",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "dashboard",
    "code": "e92c",
-   "char": "",
-   "tags": "панель огляд дашборд dashboard overview"
+   "category": "nav",
+   "tags": "панель огляд дашборд dashboard overview",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "menu",
    "code": "e92d",
-   "char": "",
-   "tags": "меню menu"
+   "category": "nav",
+   "tags": "меню menu",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "more",
    "code": "e92e",
-   "char": "",
-   "tags": "ще більше more"
+   "category": "nav",
+   "tags": "ще більше more",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "more-v",
    "code": "e92f",
-   "char": "",
-   "tags": "ще дії more vertical"
+   "category": "nav",
+   "tags": "ще дії more vertical",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "chevron-left",
    "code": "e930",
-   "char": "",
-   "tags": "назад left"
+   "category": "nav",
+   "tags": "назад left",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "chevron-right",
    "code": "e931",
-   "char": "",
-   "tags": "далі right"
+   "category": "nav",
+   "tags": "далі right",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "chevron-up",
    "code": "e932",
-   "char": "",
-   "tags": "вгору up"
+   "category": "nav",
+   "tags": "вгору up",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "chevron-down",
    "code": "e933",
-   "char": "",
-   "tags": "вниз down"
+   "category": "nav",
+   "tags": "вниз down",
+   "aliases": [
+    "chev",
+    "down"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "arrow-left",
    "code": "e934",
-   "char": "",
-   "tags": "назад back"
+   "category": "nav",
+   "tags": "назад back",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "arrow-right",
    "code": "e935",
-   "char": "",
-   "tags": "далі next"
+   "category": "nav",
+   "tags": "далі next",
+   "aliases": [
+    "arrow"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "arrow-up-right",
    "code": "e936",
-   "char": "",
-   "tags": "зростання вгору up right"
+   "category": "nav",
+   "tags": "зростання вгору up right",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "sidebar",
    "code": "e937",
-   "char": "",
-   "tags": "бічна панель sidebar"
+   "category": "nav",
+   "tags": "бічна панель sidebar",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "expand",
    "code": "e938",
-   "char": "",
-   "tags": "розгорнути expand fullscreen"
+   "category": "nav",
+   "tags": "розгорнути expand fullscreen",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "collapse",
    "code": "e939",
-   "char": "",
-   "tags": "згорнути collapse"
+   "category": "nav",
+   "tags": "згорнути collapse",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "user",
    "code": "e93a",
-   "char": "",
-   "tags": "користувач профіль user profile"
+   "category": "people",
+   "tags": "користувач профіль user profile",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "users",
    "code": "e93b",
-   "char": "",
-   "tags": "клієнти команда users clients team"
+   "category": "people",
+   "tags": "клієнти команда users clients team",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "user-plus",
    "code": "e93c",
-   "char": "",
-   "tags": "новий клієнт add user"
+   "category": "people",
+   "tags": "новий клієнт add user",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "briefcase",
    "code": "e93d",
-   "char": "",
-   "tags": "фоп виконавець компанія briefcase company"
+   "category": "people",
+   "tags": "фоп виконавець компанія briefcase company",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "id-card",
    "code": "e93e",
-   "char": "",
-   "tags": "реквізити id card"
+   "category": "people",
+   "tags": "реквізити id card",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "file",
    "code": "e93f",
-   "char": "",
-   "tags": "файл документ file document"
+   "category": "docs",
+   "tags": "файл документ file document",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "invoice",
    "code": "e940",
-   "char": "",
-   "tags": "рахунок invoice receipt bill"
+   "category": "docs",
+   "tags": "рахунок invoice receipt bill",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "act",
    "code": "e941",
-   "char": "",
-   "tags": "акт виконаних робіт act accepted"
+   "category": "docs",
+   "tags": "акт виконаних робіт act accepted",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "contract",
    "code": "e942",
-   "char": "",
-   "tags": "договір підпис contract signature"
+   "category": "docs",
+   "tags": "договір підпис contract signature",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "appendix",
    "code": "e943",
-   "char": "",
-   "tags": "додаток appendix attachment"
+   "category": "docs",
+   "tags": "додаток appendix attachment",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "pdf",
    "code": "e944",
-   "char": "",
-   "tags": "pdf"
+   "category": "docs",
+   "tags": "pdf",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "image",
    "code": "e945",
-   "char": "",
-   "tags": "зображення мініатюра image thumbnail"
+   "category": "docs",
+   "tags": "зображення мініатюра image thumbnail",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "template",
    "code": "e946",
-   "char": "",
-   "tags": "шаблон template layout"
+   "category": "docs",
+   "tags": "шаблон template layout",
+   "aliases": [
+    "layout"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "money",
    "code": "e947",
-   "char": "",
-   "tags": "гроші оплата сума money cash payment"
+   "category": "finance",
+   "tags": "гроші оплата сума money cash payment",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "card",
    "code": "e948",
-   "char": "",
-   "tags": "картка оплата card payment"
+   "category": "finance",
+   "tags": "картка оплата card payment",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "wallet",
    "code": "e949",
-   "char": "",
-   "tags": "баланс гаманець wallet balance"
+   "category": "finance",
+   "tags": "баланс гаманець wallet balance",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "percent",
    "code": "e94a",
-   "char": "",
-   "tags": "знижка податок відсоток percent discount tax"
+   "category": "finance",
+   "tags": "знижка податок відсоток percent discount tax",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "tag",
    "code": "e94b",
-   "char": "",
-   "tags": "ціна тариф каталог tag price catalog"
+   "category": "finance",
+   "tags": "ціна тариф каталог tag price catalog",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "cart",
    "code": "e94c",
-   "char": "",
-   "tags": "замовити кошик cart order"
+   "category": "finance",
+   "tags": "замовити кошик cart order",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "box",
    "code": "e94d",
-   "char": "",
-   "tags": "послуга пакет box package service"
+   "category": "finance",
+   "tags": "послуга пакет box package service",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "repeat",
    "code": "e94e",
-   "char": "",
-   "tags": "регулярні підписки repeat recurring subscription"
+   "category": "finance",
+   "tags": "регулярні підписки repeat recurring subscription",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "calendar",
    "code": "e94f",
-   "char": "",
-   "tags": "дата календар calendar date"
+   "category": "infra",
+   "tags": "дата календар calendar date",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "clock",
    "code": "e950",
-   "char": "",
-   "tags": "час clock time"
+   "category": "infra",
+   "tags": "час clock time",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "history",
    "code": "e951",
-   "char": "",
-   "tags": "історія журнал history log"
+   "category": "infra",
+   "tags": "історія журнал history log",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "timer",
    "code": "e952",
-   "char": "",
-   "tags": "таймер timer countdown"
+   "category": "infra",
+   "tags": "таймер timer countdown",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "mail",
    "code": "e953",
-   "char": "",
-   "tags": "пошта email mail"
+   "category": "comm",
+   "tags": "пошта email mail",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "chat",
    "code": "e954",
-   "char": "",
-   "tags": "чат повідомлення chat message ticket"
+   "category": "comm",
+   "tags": "чат повідомлення chat message ticket",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "bell",
    "code": "e955",
-   "char": "",
-   "tags": "сповіщення notification bell"
+   "category": "comm",
+   "tags": "сповіщення notification bell",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "phone",
    "code": "e956",
-   "char": "",
-   "tags": "телефон phone call"
+   "category": "comm",
+   "tags": "телефон phone call",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "inbox",
    "code": "e957",
-   "char": "",
-   "tags": "заявки вхідні inbox leads requests"
+   "category": "comm",
+   "tags": "заявки вхідні inbox leads requests",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "help",
    "code": "e958",
-   "char": "",
-   "tags": "довідка допомога help"
+   "category": "status",
+   "tags": "довідка допомога help",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "info",
    "code": "e959",
-   "char": "",
-   "tags": "інфо information info"
+   "category": "status",
+   "tags": "інфо information info",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "warning",
    "code": "e95a",
-   "char": "",
-   "tags": "увага попередження warning alert"
+   "category": "status",
+   "tags": "увага попередження warning alert",
+   "aliases": [
+    "warn"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "globe",
    "code": "e95b",
-   "char": "",
-   "tags": "домен сайт глобус globe domain web"
+   "category": "infra",
+   "tags": "домен сайт глобус globe domain web",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "server",
    "code": "e95c",
-   "char": "",
-   "tags": "сервер хостинг server hosting"
+   "category": "infra",
+   "tags": "сервер хостинг server hosting",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "database",
    "code": "e95d",
-   "char": "",
-   "tags": "база даних database"
+   "category": "infra",
+   "tags": "база даних database",
+   "aliases": [
+    "db"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "cloud",
    "code": "e95e",
-   "char": "",
-   "tags": "хмара cloud"
+   "category": "infra",
+   "tags": "хмара cloud",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "cpu",
    "code": "e95f",
-   "char": "",
-   "tags": "процесор cpu"
+   "category": "infra",
+   "tags": "процесор cpu",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "terminal",
    "code": "e960",
-   "char": "",
-   "tags": "термінал консоль terminal console"
+   "category": "infra",
+   "tags": "термінал консоль terminal console",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "code",
    "code": "e961",
-   "char": "",
-   "tags": "код code"
+   "category": "infra",
+   "tags": "код code",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "plug",
    "code": "e962",
-   "char": "",
-   "tags": "підключення конектор інтеграція plug connect integration"
+   "category": "infra",
+   "tags": "підключення конектор інтеграція plug connect integration",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "puzzle",
    "code": "e963",
-   "char": "",
-   "tags": "модуль плагін module plugin"
+   "category": "infra",
+   "tags": "модуль плагін module plugin",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "shield",
    "code": "e964",
-   "char": "",
-   "tags": "захист безпека shield security"
+   "category": "infra",
+   "tags": "захист безпека shield security",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "activity",
    "code": "e965",
-   "char": "",
-   "tags": "стан моніторинг activity health"
+   "category": "status",
+   "tags": "стан моніторинг activity health",
+   "aliases": [
+    "pulse"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "settings",
    "code": "e966",
-   "char": "",
-   "tags": "налаштування settings config"
+   "category": "infra",
+   "tags": "налаштування settings config gear шестерня",
+   "aliases": [
+    "cog",
+    "gear",
+    "gear-alt"
+   ],
+   "since": "1.0.0",
+   "updated": "1.2.0.0"
   },
   {
    "name": "sliders",
    "code": "e967",
-   "char": "",
-   "tags": "параметри sliders options"
+   "category": "nav",
+   "tags": "параметри sliders options",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "layers",
    "code": "e968",
-   "char": "",
-   "tags": "шари напрями layers"
+   "category": "nav",
+   "tags": "шари напрями layers",
+   "aliases": [
+    "stack"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "qr",
    "code": "e969",
-   "char": "",
-   "tags": "qr код"
+   "category": "docs",
+   "tags": "qr код",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "wrench",
    "code": "e96a",
-   "char": "",
-   "tags": "виправити інструмент fix tools wrench"
+   "category": "infra",
+   "tags": "виправити інструмент fix tools wrench",
+   "aliases": [
+    "fix"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "bug",
    "code": "e96b",
-   "char": "",
-   "tags": "помилка баг bug"
+   "category": "infra",
+   "tags": "помилка баг bug",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "chart",
    "code": "e96c",
-   "char": "",
-   "tags": "звіти графік chart report bar"
+   "category": "finance",
+   "tags": "звіти графік chart report bar",
+   "aliases": [
+    "bars"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "pie",
    "code": "e96d",
-   "char": "",
-   "tags": "частка pie"
+   "category": "finance",
+   "tags": "частка pie",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "trend",
    "code": "e96e",
-   "char": "",
-   "tags": "тренд зростання trend growth"
+   "category": "finance",
+   "tags": "тренд зростання trend growth",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "sparkles",
    "code": "e96f",
-   "char": "",
-   "tags": "ai штучний інтелект магія sparkles"
+   "category": "marketing",
+   "tags": "ai штучний інтелект магія sparkles",
+   "aliases": [
+    "ai",
+    "spark"
+   ],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "bot",
    "code": "e970",
-   "char": "",
-   "tags": "бот bot chatbot"
+   "category": "marketing",
+   "tags": "бот bot chatbot",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "palette",
    "code": "e971",
-   "char": "",
-   "tags": "тема стиль palette theme"
+   "category": "nav",
+   "tags": "тема стиль palette theme",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
   },
   {
    "name": "devolaris",
    "code": "e972",
-   "char": "",
-   "tags": "devolaris бренд логотип brand logo"
+   "category": "brand",
+   "tags": "devolaris бренд логотип brand logo",
+   "aliases": [],
+   "since": "1.0.0",
+   "updated": null
+  },
+  {
+   "name": "redo",
+   "code": "e973",
+   "category": "actions",
+   "tags": "повторити redo",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "restore",
+   "code": "e974",
+   "category": "actions",
+   "tags": "відновити restore повернути",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "move",
+   "code": "e975",
+   "category": "actions",
+   "tags": "перемістити move перенести",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "swap",
+   "code": "e976",
+   "category": "actions",
+   "tags": "обмін swap замінити",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "grip",
+   "code": "e977",
+   "category": "actions",
+   "tags": "перетягнути порядок grip drag",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "reply",
+   "code": "e978",
+   "category": "actions",
+   "tags": "відповісти reply",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "forward",
+   "code": "e979",
+   "category": "actions",
+   "tags": "переслати forward",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "attach",
+   "code": "e97a",
+   "category": "actions",
+   "tags": "вкладення attach файл скріпка",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "eraser",
+   "code": "e97b",
+   "category": "actions",
+   "tags": "очистити clear eraser",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "zoom-in",
+   "code": "e97c",
+   "category": "actions",
+   "tags": "збільшити zoom in",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "zoom-out",
+   "code": "e97d",
+   "category": "actions",
+   "tags": "зменшити zoom out",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "bookmark",
+   "code": "e97e",
+   "category": "actions",
+   "tags": "закладка bookmark зберегти",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "flag",
+   "code": "e97f",
+   "category": "actions",
+   "tags": "позначка flag пріоритет",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "check-square",
+   "code": "e980",
+   "category": "actions",
+   "tags": "вибрати check відмітка",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "square",
+   "code": "e981",
+   "category": "actions",
+   "tags": "пусто checkbox square",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "toggle-on",
+   "code": "e982",
+   "category": "actions",
+   "tags": "увімкнено toggle on",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "toggle-off",
+   "code": "e983",
+   "category": "actions",
+   "tags": "вимкнено toggle off",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "bolt",
+   "code": "e984",
+   "category": "actions",
+   "tags": "швидко встановити bolt quick",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "rocket",
+   "code": "e985",
+   "category": "actions",
+   "tags": "запуск deploy rocket публікація",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "wand",
+   "code": "e986",
+   "category": "actions",
+   "tags": "магія авто wand auto-fix виправити",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "arrow-up",
+   "code": "e987",
+   "category": "nav",
+   "tags": "вгору up",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "arrow-down",
+   "code": "e988",
+   "category": "nav",
+   "tags": "вниз down",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "chevrons-left",
+   "code": "e989",
+   "category": "nav",
+   "tags": "на початок first",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "chevrons-right",
+   "code": "e98a",
+   "category": "nav",
+   "tags": "в кінець last",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "fold",
+   "code": "e98b",
+   "category": "nav",
+   "tags": "згорнути все fold collapse",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "unfold",
+   "code": "e98c",
+   "category": "nav",
+   "tags": "розгорнути все unfold expand",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "panel-close",
+   "code": "e98d",
+   "category": "nav",
+   "tags": "згорнути меню rail sidebar close",
+   "aliases": [
+    "rail"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "panel-open",
+   "code": "e98e",
+   "category": "nav",
+   "tags": "розгорнути меню unrail sidebar open",
+   "aliases": [
+    "unrail"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "list",
+   "code": "e98f",
+   "category": "nav",
+   "tags": "список list перелік",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "list-ordered",
+   "code": "e990",
+   "category": "nav",
+   "tags": "черга queue порядок ordered",
+   "aliases": [
+    "queue"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "grid",
+   "code": "e991",
+   "category": "nav",
+   "tags": "сітка grid застосунки apps",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "table",
+   "code": "e992",
+   "category": "nav",
+   "tags": "таблиця table",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "columns",
+   "code": "e993",
+   "category": "nav",
+   "tags": "колонки columns",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "kanban",
+   "code": "e994",
+   "category": "nav",
+   "tags": "канбан kanban дошка задачі",
+   "aliases": [
+    "crm"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "tree",
+   "code": "e995",
+   "category": "nav",
+   "tags": "структура дерево tree ієрархія",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "blocks",
+   "code": "e996",
+   "category": "nav",
+   "tags": "блоки контент blocks конструктор",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "browser",
+   "code": "e997",
+   "category": "nav",
+   "tags": "сайт web browser вебсайт",
+   "aliases": [
+    "web"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "monitor",
+   "code": "e998",
+   "category": "nav",
+   "tags": "монітор desktop екран monitor",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "mobile",
+   "code": "e999",
+   "category": "nav",
+   "tags": "телефон mobile застосунок app",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "dot",
+   "code": "e99a",
+   "category": "status",
+   "tags": "точка dot статус",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "loader",
+   "code": "e99b",
+   "category": "status",
+   "tags": "завантаження loader spinner очікування",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "hourglass",
+   "code": "e99c",
+   "category": "status",
+   "tags": "очікує pending hourglass в обробці",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "ban",
+   "code": "e99d",
+   "category": "status",
+   "tags": "заблоковано blocked ban заборонено",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "pause-circle",
+   "code": "e99e",
+   "category": "status",
+   "tags": "призупинено suspended pause",
+   "aliases": [
+    "paused"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "circle-off",
+   "code": "e99f",
+   "category": "status",
+   "tags": "вимкнено off неактивно",
+   "aliases": [
+    "off"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "circle-dashed",
+   "code": "e9a0",
+   "category": "status",
+   "tags": "чернетка draft",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "shield-check",
+   "code": "e9a1",
+   "category": "status",
+   "tags": "захищено secure перевірено shield ok",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "shield-alert",
+   "code": "e9a2",
+   "category": "status",
+   "tags": "загроза risk shield alert вразливість",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "alert-octagon",
+   "code": "e9a3",
+   "category": "status",
+   "tags": "критично critical збій fail",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "badge-check",
+   "code": "e9a4",
+   "category": "status",
+   "tags": "підтверджено verified badge",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "gauge",
+   "code": "e9a5",
+   "category": "status",
+   "tags": "швидкість speed sla gauge продуктивність",
+   "aliases": [
+    "sla"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "heart-pulse",
+   "code": "e9a6",
+   "category": "status",
+   "tags": "здоровʼя health стан моніторинг",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "signal",
+   "code": "e9a7",
+   "category": "status",
+   "tags": "сигнал signal рівень",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "user-circle",
+   "code": "e9a8",
+   "category": "people",
+   "tags": "профіль account кабінет usercircle",
+   "aliases": [
+    "usercircle"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "user-check",
+   "code": "e9a9",
+   "category": "people",
+   "tags": "підтверджений verified user",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "user-x",
+   "code": "e9aa",
+   "category": "people",
+   "tags": "заблокувати block user remove",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "user-cog",
+   "code": "e9ab",
+   "category": "people",
+   "tags": "адміністратор admin ролі права roles",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "address-book",
+   "code": "e9ac",
+   "category": "people",
+   "tags": "контакти contacts адресна книга",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "building",
+   "code": "e9ad",
+   "category": "people",
+   "tags": "компанія юрособа company організація фоп",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "store",
+   "code": "e9ae",
+   "category": "people",
+   "tags": "магазин store маркетплейс shop",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "handshake",
+   "code": "e9af",
+   "category": "people",
+   "tags": "угода партнер deal handshake співпраця",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "target",
+   "code": "e9b0",
+   "category": "people",
+   "tags": "ціль target лід lead реклама",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "ticket",
+   "code": "e9b1",
+   "category": "people",
+   "tags": "тікет ticket звернення підтримка",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "headset",
+   "code": "e9b2",
+   "category": "people",
+   "tags": "підтримка support headset відділ",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "lifebuoy",
+   "code": "e9b3",
+   "category": "people",
+   "tags": "супровід care допомога life lifebuoy",
+   "aliases": [
+    "life"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "heart",
+   "code": "e9b4",
+   "category": "people",
+   "tags": "улюблене heart подяка",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "trophy",
+   "code": "e9b5",
+   "category": "people",
+   "tags": "досягнення win trophy кейс результат",
+   "aliases": [
+    "win"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "file-text",
+   "code": "e9b6",
+   "category": "docs",
+   "tags": "текст документ file text",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "file-plus",
+   "code": "e9b7",
+   "category": "docs",
+   "tags": "новий документ file new створити",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "file-check",
+   "code": "e9b8",
+   "category": "docs",
+   "tags": "підписано погоджено file approved",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "file-search",
+   "code": "e9b9",
+   "category": "docs",
+   "tags": "аудит перевірка документа file search",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "file-chart",
+   "code": "e9ba",
+   "category": "docs",
+   "tags": "звіт report звітність",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "files",
+   "code": "e9bb",
+   "category": "docs",
+   "tags": "документи files пакет документів",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "folder",
+   "code": "e9bc",
+   "category": "docs",
+   "tags": "тека папка folder",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "folder-open",
+   "code": "e9bd",
+   "category": "docs",
+   "tags": "відкрити теку folder open",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "clipboard",
+   "code": "e9be",
+   "category": "docs",
+   "tags": "буфер чек-лист clipboard задачі",
+   "aliases": [
+    "erp"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "book",
+   "code": "e9bf",
+   "category": "docs",
+   "tags": "довідка документація book docs інструкція",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "waybill",
+   "code": "e9c0",
+   "category": "docs",
+   "tags": "накладна доставка waybill truck перенесення transfer",
+   "aliases": [
+    "nakladna",
+    "transfer"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "signature",
+   "code": "e9c1",
+   "category": "docs",
+   "tags": "підпис signature підписати",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "stamp",
+   "code": "e9c2",
+   "category": "docs",
+   "tags": "печатка stamp затвердити",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "scan",
+   "code": "e9c3",
+   "category": "docs",
+   "tags": "сканувати scan розпізнати ocr",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "coin",
+   "code": "e9c4",
+   "category": "finance",
+   "tags": "монета ціна coin вартість",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "coins",
+   "code": "e9c5",
+   "category": "finance",
+   "tags": "гроші готівка cash coins баланс",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "bank",
+   "code": "e9c6",
+   "category": "finance",
+   "tags": "банк bank рахунок iban реквізити",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "refund",
+   "code": "e9c7",
+   "category": "finance",
+   "tags": "повернення коштів refund",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "discount",
+   "code": "e9c8",
+   "category": "finance",
+   "tags": "знижка discount акція промокод",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "credit",
+   "code": "e9c9",
+   "category": "finance",
+   "tags": "кредит довіри credit відстрочка оплата в борг",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "wallet-plus",
+   "code": "e9ca",
+   "category": "finance",
+   "tags": "поповнення top-up wallet plus поповнити баланс",
+   "aliases": [
+    "topup"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "calculator",
+   "code": "e9cb",
+   "category": "finance",
+   "tags": "калькулятор calc розрахунок вартості",
+   "aliases": [
+    "calc"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "scale",
+   "code": "e9cc",
+   "category": "finance",
+   "tags": "податки tax ліміти scale право юридичний",
+   "aliases": [
+    "tax"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "income",
+   "code": "e9cd",
+   "category": "finance",
+   "tags": "надходження income отримано оплати",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "expense",
+   "code": "e9ce",
+   "category": "finance",
+   "tags": "витрати expense списання",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "receipt",
+   "code": "e9cf",
+   "category": "finance",
+   "tags": "чек receipt фіскальний чек оплати",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "chat-dots",
+   "code": "e9d0",
+   "category": "comm",
+   "tags": "чат діалог chat повідомлення",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "messenger",
+   "code": "e9d1",
+   "category": "comm",
+   "tags": "месенджер telegram бот tg канал messenger",
+   "aliases": [
+    "telegram",
+    "tg"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "chat-phone",
+   "code": "e9d2",
+   "category": "comm",
+   "tags": "whatsapp viber месенджер дзвінок chat phone",
+   "aliases": [
+    "viber",
+    "wa",
+    "whatsapp"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "mail-open",
+   "code": "e9d3",
+   "category": "comm",
+   "tags": "прочитано mail open лист",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "at-sign",
+   "code": "e9d4",
+   "category": "comm",
+   "tags": "email адреса at логін",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "megaphone",
+   "code": "e9d5",
+   "category": "comm",
+   "tags": "реклама ads розсилка broadcast оголошення маркетинг",
+   "aliases": [
+    "ads"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "bell-off",
+   "code": "e9d6",
+   "category": "comm",
+   "tags": "без сповіщень mute bell off",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "phone-call",
+   "code": "e9d7",
+   "category": "comm",
+   "tags": "дзвінок call phone зателефонувати",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "video",
+   "code": "e9d8",
+   "category": "comm",
+   "tags": "відео video дзвінок зустріч",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "outbox",
+   "code": "e9d9",
+   "category": "comm",
+   "tags": "вихідні outbox черга відправки",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "webhook",
+   "code": "e9da",
+   "category": "comm",
+   "tags": "вебхук webhook hook тригер crm інтеграція",
+   "aliases": [
+    "hook"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "domain",
+   "code": "e9db",
+   "category": "infra",
+   "tags": "домен domain www реєстрація",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "dns",
+   "code": "e9dc",
+   "category": "infra",
+   "tags": "dns записи зони zone a mx",
+   "aliases": [
+    "zone",
+    "zones"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "ssl",
+   "code": "e9dd",
+   "category": "infra",
+   "tags": "ssl https сертифікат захищене зʼєднання",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "certificate",
+   "code": "e9de",
+   "category": "infra",
+   "tags": "сертифікат certificate диплом ліцензія",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "vps",
+   "code": "e9df",
+   "category": "infra",
+   "tags": "vps vds віртуальний сервер hetzner",
+   "aliases": [
+    "hetzner"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "panel",
+   "code": "e9e0",
+   "category": "infra",
+   "tags": "панель керування panel cpanel fastpanel aapanel",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "mail-server",
+   "code": "e9e1",
+   "category": "infra",
+   "tags": "поштовий сервер mail hosting smtp пошта",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "backup",
+   "code": "e9e2",
+   "category": "infra",
+   "tags": "резервна копія backup бекап відновлення",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "hdd",
+   "code": "e9e3",
+   "category": "infra",
+   "tags": "диск disk hdd ssd сховище storage",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "memory",
+   "code": "e9e4",
+   "category": "infra",
+   "tags": "памʼять ram memory",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "network",
+   "code": "e9e5",
+   "category": "infra",
+   "tags": "мережа network зʼєднання топологія",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "firewall",
+   "code": "e9e6",
+   "category": "infra",
+   "tags": "фаєрвол firewall waf захист",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "cdn",
+   "code": "e9e7",
+   "category": "infra",
+   "tags": "cdn кеш cache прискорення cloudflare",
+   "aliases": [
+    "cloudflare"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "cloud-upload",
+   "code": "e9e8",
+   "category": "infra",
+   "tags": "завантажити в хмару cloud upload",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "cloud-download",
+   "code": "e9e9",
+   "category": "infra",
+   "tags": "з хмари cloud download",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "cron",
+   "code": "e9ea",
+   "category": "infra",
+   "tags": "планувальник cron розклад schedule",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "api",
+   "code": "e9eb",
+   "category": "infra",
+   "tags": "api інтерфейс rest json",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "token",
+   "code": "e9ec",
+   "category": "infra",
+   "tags": "токен token api-ключ доступ",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "two-factor",
+   "code": "e9ed",
+   "category": "infra",
+   "tags": "2fa totp двофакторна two-factor код",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "fingerprint",
+   "code": "e9ee",
+   "category": "infra",
+   "tags": "ідентифікація id fingerprint біометрія",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "session",
+   "code": "e9ef",
+   "category": "infra",
+   "tags": "сесії sessions активні входи",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "log",
+   "code": "e9f0",
+   "category": "infra",
+   "tags": "журнал log логи аудит",
+   "aliases": [
+    "audit"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "guard",
+   "code": "e9f1",
+   "category": "infra",
+   "tags": "захист коду code guard безпека сайту",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "node",
+   "code": "e9f2",
+   "category": "infra",
+   "tags": "вузли nodes хаб hub системи",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "sso",
+   "code": "e9f3",
+   "category": "infra",
+   "tags": "єдиний вхід sso oauth devolaris id",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "update",
+   "code": "e9f4",
+   "category": "infra",
+   "tags": "оновлення update версія апдейт",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "install",
+   "code": "e9f5",
+   "category": "infra",
+   "tags": "встановити install інсталятор",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "module",
+   "code": "e9f6",
+   "category": "infra",
+   "tags": "модуль module пакет компонент",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "flow",
+   "code": "e9f7",
+   "category": "marketing",
+   "tags": "процес workflow flow автоматизація сценарій",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "flask",
+   "code": "e9f8",
+   "category": "infra",
+   "tags": "тест test самотест selftest лабораторія demo",
+   "aliases": [
+    "selftest",
+    "test"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "seo",
+   "code": "e9f9",
+   "category": "marketing",
+   "tags": "seo просування пошук ранжування",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "pen-tool",
+   "code": "e9fa",
+   "category": "marketing",
+   "tags": "дизайн design pen логотип брендинг",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "language",
+   "code": "e9fb",
+   "category": "marketing",
+   "tags": "мови language translate переклад i18n",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "map-pin",
+   "code": "e9fc",
+   "category": "marketing",
+   "tags": "адреса геолокація location map pin",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "brain",
+   "code": "e9fd",
+   "category": "marketing",
+   "tags": "ai штучний інтелект brain навчання модель",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "prompt",
+   "code": "e9fe",
+   "category": "marketing",
+   "tags": "ai асистент prompt чат-бот assistant",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "sun",
+   "code": "e9ff",
+   "category": "theme",
+   "tags": "день світла тема sun day light",
+   "aliases": [
+    "day"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "moon",
+   "code": "ea00",
+   "category": "theme",
+   "tags": "ніч темна тема moon night dark",
+   "aliases": [
+    "night"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "sunrise",
+   "code": "ea01",
+   "category": "theme",
+   "tags": "ранок світанок dawn sunrise",
+   "aliases": [
+    "dawn"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "sunset",
+   "code": "ea02",
+   "category": "theme",
+   "tags": "вечір захід evening sunset",
+   "aliases": [
+    "evening"
+   ],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "contrast",
+   "code": "ea03",
+   "category": "theme",
+   "tags": "авто тема auto contrast системна",
+   "aliases": [],
+   "since": "1.0.0.1",
+   "updated": null
+  },
+  {
+   "name": "snooze",
+   "code": "ea04",
+   "category": "status",
+   "tags": "відкласти snooze zzz сон не турбувати",
+   "aliases": [
+    "zzz"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "bell-snooze",
+   "code": "ea05",
+   "category": "status",
+   "tags": "відкласти сповіщення snooze bell",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "focus",
+   "code": "ea06",
+   "category": "status",
+   "tags": "фокус не турбувати dnd focus moon",
+   "aliases": [
+    "dnd",
+    "do-not-disturb"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "eye-off-alt",
+   "code": "ea07",
+   "category": "status",
+   "tags": "ігнорувати ignore приховати",
+   "aliases": [
+    "ignore"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "maintenance",
+   "code": "ea08",
+   "category": "status",
+   "tags": "технічні роботи maintenance обслуговування конус",
+   "aliases": [
+    "works"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "hammer",
+   "code": "ea09",
+   "category": "actions",
+   "tags": "молоток ремонт build hammer",
+   "aliases": [
+    "build"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "link-off",
+   "code": "ea0a",
+   "category": "status",
+   "tags": "розірвано звʼязок unlink link off broken",
+   "aliases": [
+    "unlink"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "wifi",
+   "code": "ea0b",
+   "category": "status",
+   "tags": "мережа wifi online",
+   "aliases": [
+    "online"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "wifi-off",
+   "code": "ea0c",
+   "category": "status",
+   "tags": "офлайн offline wifi off немає звʼязку",
+   "aliases": [
+    "offline"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "radar",
+   "code": "ea0d",
+   "category": "status",
+   "tags": "моніторинг monitor radar перевірка uptime",
+   "aliases": [
+    "monitoring",
+    "uptime"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "stopwatch",
+   "code": "ea0e",
+   "category": "status",
+   "tags": "секундомір час відповіді response time sla stopwatch",
+   "aliases": [
+    "response"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "alarm",
+   "code": "ea0f",
+   "category": "status",
+   "tags": "будильник нагадування alarm reminder",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "volume",
+   "code": "ea10",
+   "category": "media",
+   "tags": "звук гучність volume sound on",
+   "aliases": [
+    "sound",
+    "unmute"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "volume-x",
+   "code": "ea11",
+   "category": "media",
+   "tags": "без звуку mute volume off тихо",
+   "aliases": [
+    "mute",
+    "volume-off"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "mic",
+   "code": "ea12",
+   "category": "media",
+   "tags": "мікрофон голос mic voice",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "mic-off",
+   "code": "ea13",
+   "category": "media",
+   "tags": "мікрофон вимкнено mic off",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "record",
+   "code": "ea14",
+   "category": "media",
+   "tags": "запис record rec",
+   "aliases": [
+    "rec"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "play-pause",
+   "code": "ea15",
+   "category": "media",
+   "tags": "відтворити пауза play pause",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "rewind",
+   "code": "ea16",
+   "category": "media",
+   "tags": "назад rewind",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "fast-forward",
+   "code": "ea17",
+   "category": "media",
+   "tags": "вперед fast forward",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "eject",
+   "code": "ea18",
+   "category": "media",
+   "tags": "відʼєднати eject unmount",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "stop-circle",
+   "code": "ea19",
+   "category": "media",
+   "tags": "зупинити stop",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "chevrons-up",
+   "code": "ea1a",
+   "category": "priority",
+   "tags": "високий пріоритет priority high up",
+   "aliases": [
+    "priority-high"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "chevrons-down",
+   "code": "ea1b",
+   "category": "priority",
+   "tags": "низький пріоритет priority low down",
+   "aliases": [
+    "priority-low"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "trend-down",
+   "code": "ea1c",
+   "category": "priority",
+   "tags": "спад падіння trend down",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "arrow-down-right",
+   "code": "ea1d",
+   "category": "priority",
+   "tags": "вниз праворуч arrow down right",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "diamond",
+   "code": "ea1e",
+   "category": "priority",
+   "tags": "пріоритет мітка diamond ромб",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "infinity",
+   "code": "ea1f",
+   "category": "priority",
+   "tags": "безліміт unlimited infinity",
+   "aliases": [
+    "unlimited"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "hash",
+   "code": "ea20",
+   "category": "priority",
+   "tags": "номер hash тег number",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "thumbs-up",
+   "code": "ea21",
+   "category": "marketing",
+   "tags": "подобається like thumbs up добре",
+   "aliases": [
+    "like"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "thumbs-down",
+   "code": "ea22",
+   "category": "marketing",
+   "tags": "не подобається dislike thumbs down погано",
+   "aliases": [
+    "dislike"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "fire",
+   "code": "ea23",
+   "category": "marketing",
+   "tags": "гаряче hot fire популярне терміново",
+   "aliases": [
+    "hot"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "crown",
+   "code": "ea24",
+   "category": "marketing",
+   "tags": "преміум vip crown корона",
+   "aliases": [
+    "vip"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "gem",
+   "code": "ea25",
+   "category": "marketing",
+   "tags": "преміум premium gem діамант тариф",
+   "aliases": [
+    "premium"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "gift",
+   "code": "ea26",
+   "category": "finance",
+   "tags": "подарунок бонус gift акція",
+   "aliases": [
+    "bonus"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "badge-percent",
+   "code": "ea27",
+   "category": "finance",
+   "tags": "знижка акція sale badge percent",
+   "aliases": [
+    "sale"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "verified",
+   "code": "ea28",
+   "category": "status",
+   "tags": "перевірено verified підтверджено галочка",
+   "aliases": [
+    "approved"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "snowflake",
+   "code": "ea29",
+   "category": "status",
+   "tags": "заморожено freeze frozen snowflake",
+   "aliases": [
+    "freeze",
+    "frozen"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "note-add",
+   "code": "ea2a",
+   "category": "actions",
+   "tags": "нотатка додати note add",
+   "aliases": [],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "accessibility",
+   "code": "ea2b",
+   "category": "marketing",
+   "tags": "доступність accessibility a11y",
+   "aliases": [
+    "a11y"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "hryvnia",
+   "code": "ea2c",
+   "category": "finance",
+   "tags": "гривня uah ₴ валюта hryvnia",
+   "aliases": [
+    "uah"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "dollar",
+   "code": "ea2d",
+   "category": "finance",
+   "tags": "долар usd $ валюта dollar",
+   "aliases": [
+    "usd"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "euro",
+   "code": "ea2e",
+   "category": "finance",
+   "tags": "євро eur € валюта euro",
+   "aliases": [
+    "eur"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "crypto",
+   "code": "ea2f",
+   "category": "finance",
+   "tags": "криптовалюта crypto usdt btc оплата",
+   "aliases": [
+    "btc",
+    "usdt"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "exchange",
+   "code": "ea30",
+   "category": "finance",
+   "tags": "курс обмін валют exchange rate",
+   "aliases": [
+    "rate"
+   ],
+   "since": "1.1.0",
+   "updated": null
+  },
+  {
+   "name": "alert-circle",
+   "code": "ea31",
+   "category": "status",
+   "tags": "помилка увага критично alert error attention",
+   "aliases": [
+    "alert"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "status",
+   "code": "ea32",
+   "category": "status",
+   "tags": "статус онлайн офлайн індикатор крапка status dot online",
+   "aliases": [
+    "dot"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "scissors",
+   "code": "ea33",
+   "category": "actions",
+   "tags": "вирізати розрізати cut scissors",
+   "aliases": [
+    "cut"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "paperclip",
+   "code": "ea34",
+   "category": "actions",
+   "tags": "вкладення прикріпити attach attachment paperclip",
+   "aliases": [
+    "attach"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "languages",
+   "code": "ea35",
+   "category": "actions",
+   "tags": "мова переклад мультимовність language translate i18n",
+   "aliases": [
+    "lang",
+    "translate"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "checklist",
+   "code": "ea36",
+   "category": "docs",
+   "tags": "задачі чекліст список справ checklist tasks todo",
+   "aliases": [
+    "todo"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "magnet",
+   "code": "ea37",
+   "category": "marketing",
+   "tags": "лід-магніт залучення magnet lead",
+   "aliases": [],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "lightbulb",
+   "code": "ea38",
+   "category": "marketing",
+   "tags": "ідея порада idea tip lightbulb",
+   "aliases": [
+    "idea"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "git-branch",
+   "code": "ea39",
+   "category": "infra",
+   "tags": "гілка git репозиторій branch repository",
+   "aliases": [
+    "branch"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "smartphone",
+   "code": "ea3a",
+   "category": "devices",
+   "tags": "мобільний телефон застосунок smartphone mobile app",
+   "aliases": [
+    "mobile",
+    "phone-mobile"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "battery",
+   "code": "ea3b",
+   "category": "devices",
+   "tags": "батарея заряд трекер battery charge",
+   "aliases": [],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "truck",
+   "code": "ea3c",
+   "category": "devices",
+   "tags": "доставка відправка логістика delivery shipping truck",
+   "aliases": [
+    "delivery",
+    "shipping"
+   ],
+   "since": "1.2.0",
+   "updated": null
+  },
+  {
+   "name": "car",
+   "code": "ea3d",
+   "category": "devices",
+   "tags": "авто автомобіль транспорт car auto vehicle",
+   "aliases": [
+    "auto",
+    "vehicle"
+   ],
+   "since": "1.2.0",
+   "updated": null
   }
  ]
 }

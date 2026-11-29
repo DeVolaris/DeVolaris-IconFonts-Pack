@@ -1,0 +1,210 @@
+{
+ "version": "1.2.0.0",
+ "note": "Офіційні логотипи кладуться в brands/svg/<ключ>.svg з офіційних брендбуків/пресскітів. Без файлу — показується заміна: загальна іконка на кольорі бренду.",
+ "brands": {
+  "telegram": {
+   "label": "Telegram",
+   "color": "#229ED9",
+   "fallback": "send",
+   "used_in": "боти, сповіщення, контакти"
+  },
+  "viber": {
+   "label": "Viber",
+   "color": "#7360F2",
+   "fallback": "chat-phone",
+   "used_in": "контакти, розсилки"
+  },
+  "whatsapp": {
+   "label": "WhatsApp",
+   "color": "#25D366",
+   "fallback": "chat-phone",
+   "used_in": "контакти, devolaris.com"
+  },
+  "messenger": {
+   "label": "Messenger",
+   "color": "#0084FF",
+   "fallback": "chat",
+   "used_in": "контакти"
+  },
+  "instagram": {
+   "label": "Instagram",
+   "color": "#E4405F",
+   "fallback": "image",
+   "used_in": "SMM, контакти"
+  },
+  "facebook": {
+   "label": "Facebook",
+   "color": "#1877F2",
+   "fallback": "users",
+   "used_in": "Meta Ads, SMM"
+  },
+  "youtube": {
+   "label": "YouTube",
+   "color": "#FF0000",
+   "fallback": "video",
+   "used_in": "контент"
+  },
+  "tiktok": {
+   "label": "TikTok",
+   "color": "#111111",
+   "fallback": "video",
+   "used_in": "SMM"
+  },
+  "linkedin": {
+   "label": "LinkedIn",
+   "color": "#0A66C2",
+   "fallback": "briefcase",
+   "used_in": "контакти"
+  },
+  "x": {
+   "label": "X",
+   "color": "#111111",
+   "fallback": "megaphone",
+   "used_in": "SMM"
+  },
+  "discord": {
+   "label": "Discord",
+   "color": "#5865F2",
+   "fallback": "chat-dots",
+   "used_in": "спільнота"
+  },
+  "github": {
+   "label": "GitHub",
+   "color": "#181717",
+   "fallback": "code",
+   "used_in": "розробка, деплой"
+  },
+  "google": {
+   "label": "Google",
+   "color": "#4285F4",
+   "fallback": "globe",
+   "used_in": "вхід Google, аналітика"
+  },
+  "google-ads": {
+   "label": "Google Ads",
+   "color": "#4285F4",
+   "fallback": "megaphone",
+   "used_in": "маркетинг"
+  },
+  "meta-ads": {
+   "label": "Meta Ads",
+   "color": "#0866FF",
+   "fallback": "megaphone",
+   "used_in": "маркетинг"
+  },
+  "cloudflare": {
+   "label": "Cloudflare",
+   "color": "#F38020",
+   "fallback": "cdn",
+   "used_in": "CF.DeVolaris"
+  },
+  "hetzner": {
+   "label": "Hetzner",
+   "color": "#D50C2D",
+   "fallback": "vps",
+   "used_in": "Cloud → VDS"
+  },
+  "fastpanel": {
+   "label": "FASTPANEL",
+   "color": "#2F86FF",
+   "fallback": "panel",
+   "used_in": "Cloud → панелі"
+  },
+  "wordpress": {
+   "label": "WordPress",
+   "color": "#21759B",
+   "fallback": "browser",
+   "used_in": "сайти"
+  },
+  "opencart": {
+   "label": "OpenCart",
+   "color": "#23A1D1",
+   "fallback": "cart",
+   "used_in": "сайти"
+  },
+  "monobank": {
+   "label": "monobank",
+   "color": "#111111",
+   "fallback": "card",
+   "used_in": "оплати"
+  },
+  "privatbank": {
+   "label": "ПриватБанк",
+   "color": "#6FB327",
+   "fallback": "bank",
+   "used_in": "ERP → банки"
+  },
+  "liqpay": {
+   "label": "LiqPay",
+   "color": "#7AB72B",
+   "fallback": "card",
+   "used_in": "оплати"
+  },
+  "wayforpay": {
+   "label": "WayForPay",
+   "color": "#1A2B49",
+   "fallback": "card",
+   "used_in": "оплати"
+  },
+  "visa": {
+   "label": "Visa",
+   "color": "#1A1F71",
+   "fallback": "card",
+   "used_in": "оплати"
+  },
+  "mastercard": {
+   "label": "Mastercard",
+   "color": "#EB001B",
+   "fallback": "card",
+   "used_in": "оплати"
+  },
+  "paypal": {
+   "label": "PayPal",
+   "color": "#003087",
+   "fallback": "wallet",
+   "used_in": "оплати"
+  },
+  "binance": {
+   "label": "Binance",
+   "color": "#F0B90B",
+   "fallback": "crypto",
+   "used_in": "оплати криптою"
+  },
+  "usdt": {
+   "label": "Tether USDT",
+   "color": "#26A17B",
+   "fallback": "crypto",
+   "used_in": "оплати криптою"
+  },
+  "btc": {
+   "label": "Bitcoin",
+   "color": "#F7931A",
+   "fallback": "crypto",
+   "used_in": "оплати криптою"
+  },
+  "novaposhta": {
+   "label": "Нова пошта",
+   "color": "#DA291C",
+   "fallback": "box",
+   "used_in": "ERP → накладні"
+  },
+  "openai": {
+   "label": "OpenAI",
+   "color": "#111111",
+   "fallback": "sparkles",
+   "used_in": "AI-інтеграції"
+  },
+  "anthropic": {
+   "label": "Claude",
+   "color": "#D97757",
+   "fallback": "sparkles",
+   "used_in": "AI-інтеграції"
+  },
+  "figma": {
+   "label": "Figma",
+   "color": "#F24E1E",
+   "fallback": "pen-tool",
+   "used_in": "дизайн"
+  }
+ }
+}

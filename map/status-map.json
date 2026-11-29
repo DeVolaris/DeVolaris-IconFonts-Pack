@@ -1,0 +1,414 @@
+{
+ "version": "1.2.0.0",
+ "statuses": {
+  "monitor": {
+   "up": {
+    "color": "st-up",
+    "icon": "check-circle",
+    "tone": "ok",
+    "label": "Працює"
+   },
+   "down": {
+    "color": "st-down",
+    "icon": "x-circle",
+    "tone": "danger",
+    "label": "Недоступний"
+   },
+   "degraded": {
+    "color": "st-degraded",
+    "icon": "activity",
+    "tone": "warn",
+    "label": "Повільно / з помилками"
+   },
+   "paused": {
+    "color": "st-paused",
+    "icon": "pause-circle",
+    "tone": "muted",
+    "label": "Пауза"
+   },
+   "muted": {
+    "color": "st-muted",
+    "icon": "bell-off",
+    "tone": "navy",
+    "label": "Без сповіщень"
+   },
+   "snoozed": {
+    "color": "st-snooze",
+    "icon": "bell-snooze",
+    "tone": "purple",
+    "label": "Не турбувати до…"
+   },
+   "ignored": {
+    "color": "st-ignored",
+    "icon": "eye-off-alt",
+    "tone": "muted",
+    "label": "Ігнорується"
+   },
+   "pending": {
+    "color": "st-pending",
+    "icon": "clock",
+    "tone": "info",
+    "label": "Очікує перевірки"
+   },
+   "maintenance": {
+    "color": "st-maintenance",
+    "icon": "maintenance",
+    "tone": "orange",
+    "label": "Технічні роботи"
+   },
+   "ssl_ok": {
+    "color": "lock-ok",
+    "icon": "ssl",
+    "tone": "ok",
+    "label": "SSL дійсний"
+   },
+   "ssl_expiring": {
+    "color": "lock-warn",
+    "icon": "ssl",
+    "tone": "warn",
+    "label": "SSL скоро закінчиться"
+   },
+   "ssl_expired": {
+    "color": "lock-fail",
+    "icon": "ssl",
+    "tone": "danger",
+    "label": "SSL прострочено"
+   }
+  },
+  "node": {
+   "online": {
+    "color": "st-ok",
+    "icon": "wifi",
+    "tone": "ok",
+    "label": "На звʼязку"
+   },
+   "offline": {
+    "color": "st-fail",
+    "icon": "wifi-off",
+    "tone": "danger",
+    "label": "Немає звʼязку"
+   },
+   "paused": {
+    "color": "st-paused",
+    "icon": "pause-circle",
+    "tone": "muted",
+    "label": "Пауза"
+   },
+   "muted": {
+    "color": "st-muted",
+    "icon": "bell-off",
+    "tone": "navy",
+    "label": "Без сповіщень"
+   },
+   "ignored": {
+    "color": "st-ignored",
+    "icon": "eye-off-alt",
+    "tone": "muted",
+    "label": "Ігнорується"
+   },
+   "unknown": {
+    "color": "st-unknown",
+    "icon": "help",
+    "tone": "muted",
+    "label": "Невідомо"
+   },
+   "outdated": {
+    "color": "st-warn",
+    "icon": "update",
+    "tone": "warn",
+    "label": "Потрібне оновлення"
+   }
+  },
+  "doc": {
+   "draft": {
+    "color": "st-none",
+    "icon": "edit",
+    "tone": "muted",
+    "label": "Чернетка"
+   },
+   "issued": {
+    "color": "st-new",
+    "icon": "file-check",
+    "tone": "info",
+    "label": "Виставлено"
+   },
+   "sent": {
+    "color": "st-pending",
+    "icon": "send",
+    "tone": "info",
+    "label": "Надіслано"
+   },
+   "viewed": {
+    "color": "st-info",
+    "icon": "view",
+    "tone": "info",
+    "label": "Переглянуто"
+   },
+   "partial": {
+    "color": "st-degraded",
+    "icon": "coins",
+    "tone": "warn",
+    "label": "Сплачено частково"
+   },
+   "paid": {
+    "color": "st-ok",
+    "icon": "check-circle",
+    "tone": "ok",
+    "label": "Сплачено"
+   },
+   "overdue": {
+    "color": "st-critical",
+    "icon": "alert-octagon",
+    "tone": "danger",
+    "label": "Прострочено"
+   },
+   "cancelled": {
+    "color": "st-blocked",
+    "icon": "ban",
+    "tone": "muted",
+    "label": "Скасовано"
+   },
+   "signed": {
+    "color": "verified-green",
+    "icon": "signature",
+    "tone": "ok",
+    "label": "Підписано"
+   }
+  },
+  "service": {
+   "active": {
+    "color": "st-running",
+    "icon": "play",
+    "tone": "ok",
+    "label": "Активна"
+   },
+   "pending": {
+    "color": "st-pending",
+    "icon": "hourglass",
+    "tone": "info",
+    "label": "Підключається"
+   },
+   "suspended": {
+    "color": "st-paused",
+    "icon": "pause-circle",
+    "tone": "warn",
+    "label": "Призупинена"
+   },
+   "frozen": {
+    "color": "st-frozen",
+    "icon": "snowflake",
+    "tone": "teal",
+    "label": "Заморожена"
+   },
+   "blocked": {
+    "color": "st-blocked",
+    "icon": "ban",
+    "tone": "danger",
+    "label": "Заблокована"
+   },
+   "terminated": {
+    "color": "st-stopped",
+    "icon": "stop",
+    "tone": "muted",
+    "label": "Завершена"
+   },
+   "credit": {
+    "color": "st-snooze",
+    "icon": "credit",
+    "tone": "purple",
+    "label": "Кредит довіри"
+   }
+  },
+  "ticket": {
+   "open": {
+    "color": "st-new",
+    "icon": "inbox",
+    "tone": "info",
+    "label": "Відкрито"
+   },
+   "waiting": {
+    "color": "st-pending",
+    "icon": "hourglass",
+    "tone": "warn",
+    "label": "Чекає відповіді"
+   },
+   "answered": {
+    "color": "st-info",
+    "icon": "reply",
+    "tone": "info",
+    "label": "Є відповідь"
+   },
+   "closed": {
+    "color": "st-ok",
+    "icon": "check-circle",
+    "tone": "ok",
+    "label": "Закрито"
+   },
+   "low": {
+    "color": "prio-low",
+    "icon": "chevrons-down",
+    "tone": "info",
+    "label": "Низький"
+   },
+   "medium": {
+    "color": "prio-medium",
+    "icon": "diamond",
+    "tone": "warn",
+    "label": "Середній"
+   },
+   "high": {
+    "color": "prio-high",
+    "icon": "chevrons-up",
+    "tone": "orange",
+    "label": "Високий"
+   },
+   "critical": {
+    "color": "prio-critical",
+    "icon": "alert-octagon",
+    "tone": "danger",
+    "label": "Критичний"
+   }
+  },
+  "selftest": {
+   "pass": {
+    "color": "st-ok",
+    "icon": "check-circle",
+    "tone": "ok",
+    "label": "Пройдено"
+   },
+   "warn": {
+    "color": "st-warn",
+    "icon": "warning",
+    "tone": "warn",
+    "label": "Попередження"
+   },
+   "fail": {
+    "color": "st-fail",
+    "icon": "x-circle",
+    "tone": "danger",
+    "label": "Помилка"
+   },
+   "skip": {
+    "color": "st-none",
+    "icon": "minus",
+    "tone": "muted",
+    "label": "Пропущено"
+   },
+   "running": {
+    "color": "st-syncing",
+    "icon": "sync",
+    "tone": "teal",
+    "label": "Виконується"
+   }
+  },
+  "sync": {
+   "ok": {
+    "color": "st-ok",
+    "icon": "check-circle",
+    "tone": "ok",
+    "label": "Синхронізовано"
+   },
+   "running": {
+    "color": "st-syncing",
+    "icon": "sync",
+    "tone": "teal",
+    "label": "Синхронізація…"
+   },
+   "error": {
+    "color": "st-fail",
+    "icon": "x-circle",
+    "tone": "danger",
+    "label": "Помилка синхронізації"
+   },
+   "off": {
+    "color": "st-none",
+    "icon": "link-off",
+    "tone": "muted",
+    "label": "Не підключено"
+   },
+   "changes": {
+    "color": "st-new",
+    "icon": "update",
+    "tone": "info",
+    "label": "Є зміни"
+   }
+  }
+ },
+ "badges": {
+  "new": {
+   "tone": "blue",
+   "text": "NEW",
+   "title": "Нове"
+  },
+  "upd": {
+   "tone": "teal",
+   "text": "UPD",
+   "title": "Оновлено"
+  },
+  "fix": {
+   "tone": "green",
+   "text": "FIX",
+   "title": "Виправлено"
+  },
+  "sec": {
+   "tone": "red",
+   "text": "SEC",
+   "title": "Безпека"
+  },
+  "perf": {
+   "tone": "purple",
+   "text": "PERF",
+   "title": "Швидкість"
+  },
+  "beta": {
+   "tone": "purple",
+   "text": "BETA",
+   "title": "Бета"
+  },
+  "lts": {
+   "tone": "navy",
+   "text": "LTS",
+   "title": "Довга підтримка"
+  },
+  "hot": {
+   "tone": "orange",
+   "text": "HOT",
+   "title": "Популярне"
+  },
+  "top": {
+   "tone": "amber",
+   "text": "TOP",
+   "title": "Топ"
+  },
+  "pro": {
+   "tone": "navy",
+   "text": "PRO",
+   "title": "Професійний"
+  },
+  "sale": {
+   "tone": "red",
+   "text": "SALE",
+   "title": "Акція"
+  },
+  "ok": {
+   "tone": "green",
+   "text": "OK",
+   "title": "Гаразд"
+  },
+  "soon": {
+   "tone": "gray",
+   "text": "SOON",
+   "title": "Незабаром"
+  },
+  "deprecated": {
+   "tone": "gray",
+   "text": "OLD",
+   "title": "Застаріле"
+  },
+  "ai": {
+   "tone": "purple",
+   "text": "AI",
+   "title": "Штучний інтелект"
+  }
+ }
+}
